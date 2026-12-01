@@ -371,7 +371,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0081-search-in-rotated-sorted-array-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0153-find-minimum-in-rotated-sorted-array) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0154-find-minimum-in-rotated-sorted-array-ii) |
-| [1201-ugly-number-iii](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/1201-ugly-number-iii) |
+| [1201-ugly-number-iii](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1201-ugly-number-iii) |
 | [3620-network-recovery-pathways](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3620-network-recovery-pathways) |
 | [3934-smallest-unique-subarray](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3934-smallest-unique-subarray) |
 ## Math
@@ -400,7 +400,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0172-factorial-trailing-zeroes](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0172-factorial-trailing-zeroes) |
 | [0204-count-primes](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0204-count-primes) |
 | [0264-ugly-number-ii](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0264-ugly-number-ii) |
-| [1201-ugly-number-iii](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/1201-ugly-number-iii) |
+| [1201-ugly-number-iii](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1201-ugly-number-iii) |
 | [1344-angle-between-hands-of-a-clock](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1344-angle-between-hands-of-a-clock) |
 | [1352-product-of-the-last-k-numbers](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1352-product-of-the-last-k-numbers) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1523-count-odd-numbers-in-an-interval-range) |
@@ -523,7 +523,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0204-count-primes) |
-| [1201-ugly-number-iii](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/1201-ugly-number-iii) |
+| [1201-ugly-number-iii](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1201-ugly-number-iii) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3411-maximum-subarray-with-equal-products) |
 ## Matrix
 |  |
@@ -734,12 +734,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0149-max-points-on-a-line](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0149-max-points-on-a-line) |
-| [1201-ugly-number-iii](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/1201-ugly-number-iii) |
+| [1201-ugly-number-iii](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1201-ugly-number-iii) |
 ## Greatest Common Divisor
 |  |
 | ------- |
 | [0149-max-points-on-a-line](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0149-max-points-on-a-line) |
-| [1201-ugly-number-iii](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/1201-ugly-number-iii) |
+| [1201-ugly-number-iii](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1201-ugly-number-iii) |
 ## Memoization
 |  |
 | ------- |
@@ -754,7 +754,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0062-unique-paths) |
-| [1201-ugly-number-iii](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/1201-ugly-number-iii) |
+| [1201-ugly-number-iii](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1201-ugly-number-iii) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -798,9 +798,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Least Common Multiple
 |  |
 | ------- |
-| [1201-ugly-number-iii](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/1201-ugly-number-iii) |
+| [1201-ugly-number-iii](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1201-ugly-number-iii) |
 ## Inclusion-Exclusion Principle
 |  |
 | ------- |
-| [1201-ugly-number-iii](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/1201-ugly-number-iii) |
+| [1201-ugly-number-iii](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
