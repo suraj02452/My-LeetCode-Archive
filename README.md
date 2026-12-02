@@ -350,7 +350,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0145-binary-tree-postorder-traversal](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0145-binary-tree-postorder-traversal) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0155-min-stack) |
-| [0173-binary-search-tree-iterator](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/0173-binary-search-tree-iterator) |
+| [0173-binary-search-tree-iterator](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0173-binary-search-tree-iterator) |
 | [0232-implement-queue-using-stacks](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0232-implement-queue-using-stacks) |
 | [0874-backspace-string-compare](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0874-backspace-string-compare) |
 ## Simulation
@@ -585,7 +585,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0129-sum-root-to-leaf-numbers](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0129-sum-root-to-leaf-numbers) |
 | [0144-binary-tree-preorder-traversal](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0145-binary-tree-postorder-traversal) |
-| [0173-binary-search-tree-iterator](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/0173-binary-search-tree-iterator) |
+| [0173-binary-search-tree-iterator](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0173-binary-search-tree-iterator) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3331-find-subtree-sizes-after-changes) |
 ## Depth-First Search
 |  |
@@ -659,7 +659,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0129-sum-root-to-leaf-numbers](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0129-sum-root-to-leaf-numbers) |
 | [0144-binary-tree-preorder-traversal](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0145-binary-tree-postorder-traversal) |
-| [0173-binary-search-tree-iterator](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/0173-binary-search-tree-iterator) |
+| [0173-binary-search-tree-iterator](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0173-binary-search-tree-iterator) |
 ## Newton's Method
 |  |
 | ------- |
@@ -677,7 +677,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0099-recover-binary-search-tree](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0099-recover-binary-search-tree) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0108-convert-sorted-array-to-binary-search-tree) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0109-convert-sorted-list-to-binary-search-tree) |
-| [0173-binary-search-tree-iterator](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/0173-binary-search-tree-iterator) |
+| [0173-binary-search-tree-iterator](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0173-binary-search-tree-iterator) |
 ## Graph Theory
 |  |
 | ------- |
@@ -698,7 +698,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0155-min-stack) |
-| [0173-binary-search-tree-iterator](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/0173-binary-search-tree-iterator) |
+| [0173-binary-search-tree-iterator](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0173-binary-search-tree-iterator) |
 | [0208-implement-trie-prefix-tree](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0208-implement-trie-prefix-tree) |
 | [0232-implement-queue-using-stacks](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0232-implement-queue-using-stacks) |
 | [1352-product-of-the-last-k-numbers](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1352-product-of-the-last-k-numbers) |
@@ -811,5 +811,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Iterator
 |  |
 | ------- |
-| [0173-binary-search-tree-iterator](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/0173-binary-search-tree-iterator) |
+| [0173-binary-search-tree-iterator](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0173-binary-search-tree-iterator) |
 <!---LeetCode Topics End-->
