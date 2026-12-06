@@ -112,7 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0551-student-attendance-record-i](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0551-student-attendance-record-i) |
 | [0857-positions-of-large-groups](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0857-positions-of-large-groups) |
 | [0874-backspace-string-compare](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0874-backspace-string-compare) |
-| [1202-smallest-string-with-swaps](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/1202-smallest-string-with-swaps) |
+| [1202-smallest-string-with-swaps](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1202-smallest-string-with-swaps) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/2243-calculate-digit-sum-of-a-string) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/2911-minimum-changes-to-make-k-semi-palindromes) |
@@ -160,7 +160,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0389-find-the-difference) |
 | [0645-set-mismatch](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0645-set-mismatch) |
-| [1202-smallest-string-with-swaps](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/1202-smallest-string-with-swaps) |
+| [1202-smallest-string-with-swaps](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1357-apply-discount-every-n-orders) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3331-find-subtree-sizes-after-changes) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3532-path-existence-queries-in-a-graph-i) |
@@ -181,7 +181,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0242-valid-anagram) |
 | [0389-find-the-difference](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0389-find-the-difference) |
 | [0645-set-mismatch](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0645-set-mismatch) |
-| [1202-smallest-string-with-swaps](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/1202-smallest-string-with-swaps) |
+| [1202-smallest-string-with-swaps](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1202-smallest-string-with-swaps) |
 | [1833-maximum-ice-cream-bars](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1833-maximum-ice-cream-bars) |
 | [1840-maximum-building-height](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1840-maximum-building-height) |
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1846-maximum-element-after-decreasing-and-rearranging) |
@@ -254,7 +254,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0204-count-primes](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0204-count-primes) |
 | [0283-move-zeroes](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0283-move-zeroes) |
 | [0645-set-mismatch](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0645-set-mismatch) |
-| [1202-smallest-string-with-swaps](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/1202-smallest-string-with-swaps) |
+| [1202-smallest-string-with-swaps](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1202-smallest-string-with-swaps) |
 | [1352-product-of-the-last-k-numbers](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1357-apply-discount-every-n-orders) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1524-number-of-sub-arrays-with-odd-sum) |
@@ -624,7 +624,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0144-binary-tree-preorder-traversal](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0145-binary-tree-postorder-traversal) |
 | [0207-course-schedule](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0207-course-schedule) |
-| [1202-smallest-string-with-swaps](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/1202-smallest-string-with-swaps) |
+| [1202-smallest-string-with-swaps](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1202-smallest-string-with-swaps) |
 | [2097-valid-arrangement-of-pairs](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/2097-valid-arrangement-of-pairs) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3331-find-subtree-sizes-after-changes) |
 ## Breadth-First Search
@@ -645,7 +645,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0130-surrounded-regions](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0130-surrounded-regions) |
 | [0133-clone-graph](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0133-clone-graph) |
 | [0207-course-schedule](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0207-course-schedule) |
-| [1202-smallest-string-with-swaps](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/1202-smallest-string-with-swaps) |
+| [1202-smallest-string-with-swaps](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1202-smallest-string-with-swaps) |
 ## Binary Tree
 |  |
 | ------- |
@@ -731,7 +731,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0128-longest-consecutive-sequence) |
 | [0130-surrounded-regions](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0130-surrounded-regions) |
-| [1202-smallest-string-with-swaps](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/1202-smallest-string-with-swaps) |
+| [1202-smallest-string-with-swaps](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1202-smallest-string-with-swaps) |
 | [2076-process-restricted-friend-requests](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/2076-process-restricted-friend-requests) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3532-path-existence-queries-in-a-graph-i) |
 ## Bucket Sort
