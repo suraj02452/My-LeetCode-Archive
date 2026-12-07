@@ -113,7 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0857-positions-of-large-groups](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0857-positions-of-large-groups) |
 | [0874-backspace-string-compare](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0874-backspace-string-compare) |
 | [1202-smallest-string-with-swaps](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1202-smallest-string-with-swaps) |
-| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/2243-calculate-digit-sum-of-a-string) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/2911-minimum-changes-to-make-k-semi-palindromes) |
@@ -342,7 +342,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0264-ugly-number-ii](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0264-ugly-number-ii) |
 | [0392-is-subsequence](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0392-is-subsequence) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1524-number-of-sub-arrays-with-odd-sum) |
-| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3620-network-recovery-pathways](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3620-network-recovery-pathways) |
@@ -487,7 +487,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0135-candy](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0135-candy) |
 | [1833-maximum-ice-cream-bars](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1833-maximum-ice-cream-bars) |
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1846-maximum-element-after-decreasing-and-rearranging) |
-| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/2567-minimum-score-by-changing-two-elements) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3947-maximum-number-of-items-from-sale-ii) |
