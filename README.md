@@ -629,6 +629,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0145-binary-tree-postorder-traversal](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0145-binary-tree-postorder-traversal) |
 | [0207-course-schedule](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0207-course-schedule) |
 | [1202-smallest-string-with-swaps](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1202-smallest-string-with-swaps) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2097-valid-arrangement-of-pairs](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/2097-valid-arrangement-of-pairs) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3331-find-subtree-sizes-after-changes) |
 ## Breadth-First Search
@@ -650,6 +651,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0133-clone-graph](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0133-clone-graph) |
 | [0207-course-schedule](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0207-course-schedule) |
 | [1202-smallest-string-with-swaps](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1202-smallest-string-with-swaps) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 ## Binary Tree
 |  |
 | ------- |
@@ -703,6 +705,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0133-clone-graph](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0133-clone-graph) |
 | [0207-course-schedule](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0207-course-schedule) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2076-process-restricted-friend-requests](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/2076-process-restricted-friend-requests) |
 | [2097-valid-arrangement-of-pairs](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/2097-valid-arrangement-of-pairs) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3532-path-existence-queries-in-a-graph-i) |
@@ -711,11 +714,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0207-course-schedule) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [3620-network-recovery-pathways](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3620-network-recovery-pathways) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0207-course-schedule) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 ## Design
 |  |
 | ------- |
