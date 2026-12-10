@@ -165,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0645-set-mismatch](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0645-set-mismatch) |
 | [1202-smallest-string-with-swaps](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1357-apply-discount-every-n-orders) |
+| [2295-replace-elements-in-an-array](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/2301-match-substring-after-replacement) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3331-find-subtree-sizes-after-changes) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3532-path-existence-queries-in-a-graph-i) |
@@ -268,6 +269,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1846-maximum-element-after-decreasing-and-rearranging) |
 | [2097-valid-arrangement-of-pairs](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/2256-minimum-average-difference) |
+| [2295-replace-elements-in-an-array](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/2301-match-substring-after-replacement) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/2567-minimum-score-by-changing-two-elements) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3041-maximize-consecutive-elements-in-an-array-after-modification) |
@@ -379,6 +381,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0067-add-binary) |
 | [0874-backspace-string-compare](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0874-backspace-string-compare) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/2243-calculate-digit-sum-of-a-string) |
+| [2295-replace-elements-in-an-array](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3561-resulting-string-after-adjacent-removals) |
 ## Binary Search
