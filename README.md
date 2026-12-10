@@ -437,7 +437,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3336-find-the-number-of-subsequences-with-equal-gcd) |
 | [3360-stone-removal-game](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3411-maximum-subarray-with-equal-products) |
-| [3658-gcd-of-odd-and-even-sums](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/3658-gcd-of-odd-and-even-sums) |
+| [3658-gcd-of-odd-and-even-sums](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3658-gcd-of-odd-and-even-sums) |
 | [3700-number-of-zigzag-arrays-ii](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3700-number-of-zigzag-arrays-ii) |
 ## Divide and Conquer
 |  |
@@ -557,7 +557,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1201-ugly-number-iii](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1201-ugly-number-iii) |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3336-find-the-number-of-subsequences-with-equal-gcd) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3411-maximum-subarray-with-equal-products) |
-| [3658-gcd-of-odd-and-even-sums](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/3658-gcd-of-odd-and-even-sums) |
+| [3658-gcd-of-odd-and-even-sums](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3658-gcd-of-odd-and-even-sums) |
 ## Matrix
 |  |
 | ------- |
