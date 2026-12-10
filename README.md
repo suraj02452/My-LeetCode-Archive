@@ -274,7 +274,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2567-minimum-score-by-changing-two-elements](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/2567-minimum-score-by-changing-two-elements) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3331-find-subtree-sizes-after-changes) |
-| [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
+| [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3336-find-the-number-of-subsequences-with-equal-gcd) |
 | [3364-minimum-positive-sum-subarray](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3364-minimum-positive-sum-subarray) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3411-maximum-subarray-with-equal-products) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3532-path-existence-queries-in-a-graph-i) |
@@ -355,7 +355,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3041-maximize-consecutive-elements-in-an-array-after-modification) |
-| [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
+| [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3336-find-the-number-of-subsequences-with-equal-gcd) |
 | [3620-network-recovery-pathways](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3620-network-recovery-pathways) |
 | [3699-number-of-zigzag-arrays-i](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3699-number-of-zigzag-arrays-i) |
 | [3700-number-of-zigzag-arrays-ii](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3700-number-of-zigzag-arrays-ii) |
@@ -434,7 +434,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1523-count-odd-numbers-in-an-interval-range) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1524-number-of-sub-arrays-with-odd-sum) |
 | [1840-maximum-building-height](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1840-maximum-building-height) |
-| [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
+| [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3336-find-the-number-of-subsequences-with-equal-gcd) |
 | [3360-stone-removal-game](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3411-maximum-subarray-with-equal-products) |
 | [3700-number-of-zigzag-arrays-ii](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3700-number-of-zigzag-arrays-ii) |
@@ -554,7 +554,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0204-count-primes](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0204-count-primes) |
 | [1201-ugly-number-iii](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1201-ugly-number-iii) |
-| [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
+| [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3336-find-the-number-of-subsequences-with-equal-gcd) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3411-maximum-subarray-with-equal-products) |
 ## Matrix
 |  |
@@ -786,13 +786,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0149-max-points-on-a-line](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0149-max-points-on-a-line) |
 | [1201-ugly-number-iii](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1201-ugly-number-iii) |
-| [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
+| [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3336-find-the-number-of-subsequences-with-equal-gcd) |
 ## Greatest Common Divisor
 |  |
 | ------- |
 | [0149-max-points-on-a-line](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0149-max-points-on-a-line) |
 | [1201-ugly-number-iii](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1201-ugly-number-iii) |
-| [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
+| [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3336-find-the-number-of-subsequences-with-equal-gcd) |
 ## Memoization
 |  |
 | ------- |
