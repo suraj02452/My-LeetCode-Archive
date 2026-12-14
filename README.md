@@ -123,7 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3331-find-subtree-sizes-after-changes) |
-| [3348-smallest-divisible-digit-product-ii](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/3348-smallest-divisible-digit-product-ii) |
+| [3348-smallest-divisible-digit-product-ii](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3348-smallest-divisible-digit-product-ii) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3884-first-matching-character-from-both-ends) |
 | [3983-subsequence-after-one-replacement](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3983-subsequence-after-one-replacement) |
@@ -447,7 +447,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1524-number-of-sub-arrays-with-odd-sum) |
 | [1840-maximum-building-height](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1840-maximum-building-height) |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3336-find-the-number-of-subsequences-with-equal-gcd) |
-| [3348-smallest-divisible-digit-product-ii](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/3348-smallest-divisible-digit-product-ii) |
+| [3348-smallest-divisible-digit-product-ii](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3348-smallest-divisible-digit-product-ii) |
 | [3360-stone-removal-game](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3411-maximum-subarray-with-equal-products) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3658-gcd-of-odd-and-even-sums) |
@@ -518,7 +518,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1846-maximum-element-after-decreasing-and-rearranging) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/2567-minimum-score-by-changing-two-elements) |
-| [3348-smallest-divisible-digit-product-ii](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/3348-smallest-divisible-digit-product-ii) |
+| [3348-smallest-divisible-digit-product-ii](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3348-smallest-divisible-digit-product-ii) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3947-maximum-number-of-items-from-sale-ii) |
@@ -541,7 +541,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0126-word-ladder-ii](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0126-word-ladder-ii) |
 | [0131-palindrome-partitioning](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0131-palindrome-partitioning) |
 | [0140-word-break-ii](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0140-word-break-ii) |
-| [3348-smallest-divisible-digit-product-ii](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/3348-smallest-divisible-digit-product-ii) |
+| [3348-smallest-divisible-digit-product-ii](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3348-smallest-divisible-digit-product-ii) |
 ## Sliding Window
 |  |
 | ------- |
@@ -574,7 +574,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0204-count-primes](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0204-count-primes) |
 | [1201-ugly-number-iii](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1201-ugly-number-iii) |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3336-find-the-number-of-subsequences-with-equal-gcd) |
-| [3348-smallest-divisible-digit-product-ii](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/3348-smallest-divisible-digit-product-ii) |
+| [3348-smallest-divisible-digit-product-ii](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3348-smallest-divisible-digit-product-ii) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3411-maximum-subarray-with-equal-products) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3658-gcd-of-odd-and-even-sums) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3867-sum-of-gcd-of-formed-pairs) |
