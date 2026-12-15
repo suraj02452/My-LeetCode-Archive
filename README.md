@@ -274,7 +274,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1833-maximum-ice-cream-bars](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1833-maximum-ice-cream-bars) |
 | [1840-maximum-building-height](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1840-maximum-building-height) |
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1846-maximum-element-after-decreasing-and-rearranging) |
-| [1992-find-all-groups-of-farmland](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/1992-find-all-groups-of-farmland) |
+| [1992-find-all-groups-of-farmland](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/2256-minimum-average-difference) |
@@ -592,7 +592,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0079-word-search](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0079-word-search) |
 | [0130-surrounded-regions](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0130-surrounded-regions) |
 | [1267-count-servers-that-communicate](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1267-count-servers-that-communicate) |
-| [1992-find-all-groups-of-farmland](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/1992-find-all-groups-of-farmland) |
+| [1992-find-all-groups-of-farmland](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/2088-count-fertile-pyramids-in-a-land) |
 ## Algorithm X
 |  |
@@ -670,7 +670,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1202-smallest-string-with-swaps](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1203-sort-items-by-groups-respecting-dependencies) |
 | [1267-count-servers-that-communicate](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1267-count-servers-that-communicate) |
-| [1992-find-all-groups-of-farmland](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/1992-find-all-groups-of-farmland) |
+| [1992-find-all-groups-of-farmland](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/2097-valid-arrangement-of-pairs) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3331-find-subtree-sizes-after-changes) |
 ## Breadth-First Search
@@ -694,7 +694,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1202-smallest-string-with-swaps](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1203-sort-items-by-groups-respecting-dependencies) |
 | [1267-count-servers-that-communicate](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1267-count-servers-that-communicate) |
-| [1992-find-all-groups-of-farmland](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/1992-find-all-groups-of-farmland) |
+| [1992-find-all-groups-of-farmland](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1992-find-all-groups-of-farmland) |
 ## Binary Tree
 |  |
 | ------- |
