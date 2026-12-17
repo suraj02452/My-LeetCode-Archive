@@ -264,7 +264,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0164-maximum-gap](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0164-maximum-gap) |
 | [0169-majority-element](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0169-majority-element) |
-| [0174-dungeon-game](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/0174-dungeon-game) |
+| [0174-dungeon-game](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0174-dungeon-game) |
 | [0204-count-primes](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0204-count-primes) |
 | [0283-move-zeroes](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0283-move-zeroes) |
 | [0645-set-mismatch](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0645-set-mismatch) |
@@ -362,7 +362,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0139-word-break](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0139-word-break) |
 | [0140-word-break-ii](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0140-word-break-ii) |
 | [0152-maximum-product-subarray](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0152-maximum-product-subarray) |
-| [0174-dungeon-game](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/0174-dungeon-game) |
+| [0174-dungeon-game](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0174-dungeon-game) |
 | [0264-ugly-number-ii](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0264-ugly-number-ii) |
 | [0392-is-subsequence](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0392-is-subsequence) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1524-number-of-sub-arrays-with-odd-sum) |
@@ -596,7 +596,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0074-search-a-2d-matrix](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0074-search-a-2d-matrix) |
 | [0079-word-search](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0079-word-search) |
 | [0130-surrounded-regions](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0130-surrounded-regions) |
-| [0174-dungeon-game](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/0174-dungeon-game) |
+| [0174-dungeon-game](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0174-dungeon-game) |
 | [1267-count-servers-that-communicate](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1267-count-servers-that-communicate) |
 | [1992-find-all-groups-of-farmland](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/2088-count-fertile-pyramids-in-a-land) |
