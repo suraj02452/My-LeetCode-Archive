@@ -55,7 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0345-reverse-vowels-of-a-string](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0392-is-subsequence) |
 | [0874-backspace-string-compare](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0874-backspace-string-compare) |
-| [1961-check-if-string-is-a-prefix-of-array](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1961-check-if-string-is-a-prefix-of-array) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3867-sum-of-gcd-of-formed-pairs) |
 | [3884-first-matching-character-from-both-ends](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3884-first-matching-character-from-both-ends) |
@@ -118,7 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1081-smallest-subsequence-of-distinct-characters) |
 | [1202-smallest-string-with-swaps](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1202-smallest-string-with-swaps) |
 | [1844-replace-all-digits-with-characters](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1844-replace-all-digits-with-characters) |
-| [1961-check-if-string-is-a-prefix-of-array](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1961-check-if-string-is-a-prefix-of-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/2243-calculate-digit-sum-of-a-string) |
@@ -278,7 +278,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1833-maximum-ice-cream-bars](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1833-maximum-ice-cream-bars) |
 | [1840-maximum-building-height](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1840-maximum-building-height) |
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1846-maximum-element-after-decreasing-and-rearranging) |
-| [1961-check-if-string-is-a-prefix-of-array](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/2097-valid-arrangement-of-pairs) |
