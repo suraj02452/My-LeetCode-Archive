@@ -1,0 +1,62 @@
+class Solution {
+public:
+    int longestArithmetic(vector<int>& nums) {
+        int n = nums.size();
+        vector<int> left(n, 1), right(n, 1);
+        
+        // Longest arithmetic subarray ending at i
+        left[1] = 2;
+        for (int i = 2; i < n; ++i) {
+            if (nums[i] - nums[i - 1] == nums[i - 1] - nums[i - 2]) {
+                left[i] = left[i - 1] + 1;
+            } else {
+                left[i] = 2;
+            }
+        }
+        
+        // Longest arithmetic subarray starting at i
+        right[n - 2] = 2;
+        for (int i = n - 3; i >= 0; --i) {
+            if (nums[i + 1] - nums[i] == nums[i + 2] - nums[i + 1]) {
+                right[i] = right[i + 1] + 1;
+            } else {
+                right[i] = 2;
+            }
+        }
+        
+        int ans = 2;
+        for (int i = 0; i < n; ++i) {
+            ans = max(ans, left[i]);
+            
+            // Case 1: Extend left subarray by changing nums[i]
+            if (i > 0) {
+                ans = max(ans, left[i - 1] + 1);
+            }
+            
+            // Case 2: Extend right subarray by changing nums[i]
+            if (i < n - 1) {
+                ans = max(ans, right[i + 1] + 1);
+            }
+            
+            // Case 3: Bridge nums[i-1] and nums[i+1] by changing nums[i]
+            if (i > 0 && i < n - 1) {
+                long long diff = (long long)nums[i + 1] - nums[i - 1];
+                if (diff % 2 == 0) {
+                    long long d = diff / 2;
+                    int total = 3;
+                    
+                    if (i - 1 > 0 && (long long)nums[i - 1] - nums[i - 2] == d) {
+                        total += left[i - 1] - 1;
+                    }
+                    if (i + 1 < n - 1 && (long long)nums[i + 2] - nums[i + 1] == d) {
+                        total += right[i + 1] - 1;
+                    }
+                    
+                    ans = max(ans, total);
+                }
+            }
+        }
+        
+        return ans;
+    }
+};
