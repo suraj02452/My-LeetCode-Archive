@@ -292,7 +292,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3336-find-the-number-of-subsequences-with-equal-gcd) |
 | [3364-minimum-positive-sum-subarray](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3364-minimum-positive-sum-subarray) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3411-maximum-subarray-with-equal-products) |
-| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3532-path-existence-queries-in-a-graph-i) |
 | [3620-network-recovery-pathways](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3620-network-recovery-pathways) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -377,7 +377,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3336-find-the-number-of-subsequences-with-equal-gcd) |
-| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3620-network-recovery-pathways](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3620-network-recovery-pathways) |
 | [3699-number-of-zigzag-arrays-i](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3699-number-of-zigzag-arrays-i) |
 | [3700-number-of-zigzag-arrays-ii](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3700-number-of-zigzag-arrays-ii) |
@@ -859,7 +859,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1524-number-of-sub-arrays-with-odd-sum) |
 | [2256-minimum-average-difference](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/2256-minimum-average-difference) |
 | [3364-minimum-positive-sum-subarray](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3364-minimum-positive-sum-subarray) |
-| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3699-number-of-zigzag-arrays-i](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3699-number-of-zigzag-arrays-i) |
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3739-count-subarrays-with-majority-element-ii) |
 ## Counting Sort
@@ -921,5 +921,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Li Chao Tree
 |  |
 | ------- |
-| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3500-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
