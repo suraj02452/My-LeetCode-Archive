@@ -282,6 +282,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1992-find-all-groups-of-farmland](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/2097-valid-arrangement-of-pairs) |
+| [2104-sum-of-subarray-ranges](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/2104-sum-of-subarray-ranges) |
 | [2256-minimum-average-difference](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/2301-match-substring-after-replacement) |
@@ -396,6 +397,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0232-implement-queue-using-stacks](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0232-implement-queue-using-stacks) |
 | [0874-backspace-string-compare](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0874-backspace-string-compare) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1081-smallest-subsequence-of-distinct-characters) |
+| [2104-sum-of-subarray-ranges](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/2104-sum-of-subarray-ranges) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3561-resulting-string-after-adjacent-removals) |
 ## Simulation
 |  |
@@ -624,6 +626,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0042-trapping-rain-water](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0042-trapping-rain-water) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1081-smallest-subsequence-of-distinct-characters) |
+| [2104-sum-of-subarray-ranges](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/2104-sum-of-subarray-ranges) |
 ## Tree
 |  |
 | ------- |
