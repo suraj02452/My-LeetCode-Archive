@@ -119,7 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1202-smallest-string-with-swaps](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1202-smallest-string-with-swaps) |
 | [1844-replace-all-digits-with-characters](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1961-check-if-string-is-a-prefix-of-array) |
-| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/2243-calculate-digit-sum-of-a-string) |
@@ -373,7 +373,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0264-ugly-number-ii](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0264-ugly-number-ii) |
 | [0392-is-subsequence](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0392-is-subsequence) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1524-number-of-sub-arrays-with-odd-sum) |
-| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/2088-count-fertile-pyramids-in-a-land) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/2911-minimum-changes-to-make-k-semi-palindromes) |
