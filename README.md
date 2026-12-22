@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0175-combine-two-tables](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0175-combine-two-tables) |
 | [0176-second-highest-salary](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0176-second-highest-salary) |
+| [0177-nth-highest-salary](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/0177-nth-highest-salary) |
 | [0181-employees-earning-more-than-their-managers](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0181-employees-earning-more-than-their-managers) |
 | [0184-department-highest-salary](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0184-department-highest-salary) |
 | [0196-delete-duplicate-emails](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0196-delete-duplicate-emails) |
