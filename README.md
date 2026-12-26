@@ -52,7 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0148-sort-list](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0148-sort-list) |
 | [0151-reverse-words-in-a-string](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0151-reverse-words-in-a-string) |
 | [0165-compare-version-numbers](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0165-compare-version-numbers) |
-| [0189-rotate-array](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/0189-rotate-array) |
+| [0189-rotate-array](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0345-reverse-vowels-of-a-string) |
@@ -275,7 +275,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0174-dungeon-game](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0174-dungeon-game) |
 | [0179-largest-number](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0179-largest-number) |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0188-best-time-to-buy-and-sell-stock-iv) |
-| [0189-rotate-array](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/0189-rotate-array) |
+| [0189-rotate-array](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0189-rotate-array) |
 | [0204-count-primes](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0204-count-primes) |
 | [0283-move-zeroes](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0283-move-zeroes) |
 | [0645-set-mismatch](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0645-set-mismatch) |
@@ -462,7 +462,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0166-fraction-to-recurring-decimal](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0166-fraction-to-recurring-decimal) |
 | [0171-excel-sheet-column-number](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0171-excel-sheet-column-number) |
 | [0172-factorial-trailing-zeroes](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0172-factorial-trailing-zeroes) |
-| [0189-rotate-array](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/0189-rotate-array) |
+| [0189-rotate-array](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0189-rotate-array) |
 | [0204-count-primes](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0204-count-primes) |
 | [0264-ugly-number-ii](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0264-ugly-number-ii) |
 | [1201-ugly-number-iii](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1201-ugly-number-iii) |
