@@ -107,7 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0179-largest-number](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0179-largest-number) |
 | [0205-isomorphic-strings](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0205-isomorphic-strings) |
 | [0208-implement-trie-prefix-tree](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0208-implement-trie-prefix-tree) |
-| [0212-word-search-ii](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/0212-word-search-ii) |
+| [0212-word-search-ii](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0212-word-search-ii) |
 | [0242-valid-anagram](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0242-valid-anagram) |
 | [0299-bulls-and-cows](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0299-bulls-and-cows) |
 | [0344-reverse-string](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0344-reverse-string) |
@@ -279,7 +279,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0188-best-time-to-buy-and-sell-stock-iv) |
 | [0189-rotate-array](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0189-rotate-array) |
 | [0204-count-primes](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0204-count-primes) |
-| [0212-word-search-ii](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/0212-word-search-ii) |
+| [0212-word-search-ii](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0212-word-search-ii) |
 | [0283-move-zeroes](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0283-move-zeroes) |
 | [0645-set-mismatch](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0645-set-mismatch) |
 | [1202-smallest-string-with-swaps](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1202-smallest-string-with-swaps) |
@@ -321,7 +321,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0139-word-break](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0139-word-break) |
 | [0140-word-break-ii](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0140-word-break-ii) |
 | [0208-implement-trie-prefix-tree](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0208-implement-trie-prefix-tree) |
-| [0212-word-search-ii](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/0212-word-search-ii) |
+| [0212-word-search-ii](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0212-word-search-ii) |
 ## Queue
 |  |
 | ------- |
@@ -572,7 +572,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0126-word-ladder-ii](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0126-word-ladder-ii) |
 | [0131-palindrome-partitioning](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0131-palindrome-partitioning) |
 | [0140-word-break-ii](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0140-word-break-ii) |
-| [0212-word-search-ii](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/0212-word-search-ii) |
+| [0212-word-search-ii](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0212-word-search-ii) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3348-smallest-divisible-digit-product-ii) |
 ## Sliding Window
 |  |
@@ -624,7 +624,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0079-word-search](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0079-word-search) |
 | [0130-surrounded-regions](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0130-surrounded-regions) |
 | [0174-dungeon-game](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0174-dungeon-game) |
-| [0212-word-search-ii](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/0212-word-search-ii) |
+| [0212-word-search-ii](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0212-word-search-ii) |
 | [1267-count-servers-that-communicate](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1267-count-servers-that-communicate) |
 | [1992-find-all-groups-of-farmland](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/2088-count-fertile-pyramids-in-a-land) |
