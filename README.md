@@ -55,7 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0165-compare-version-numbers](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0165-compare-version-numbers) |
 | [0189-rotate-array](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0283-move-zeroes) |
-| [0295-find-median-from-data-stream](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/0295-find-median-from-data-stream) |
+| [0295-find-median-from-data-stream](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0295-find-median-from-data-stream) |
 | [0344-reverse-string](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0392-is-subsequence) |
@@ -202,7 +202,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0179-largest-number](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0179-largest-number) |
 | [0218-the-skyline-problem](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0218-the-skyline-problem) |
 | [0242-valid-anagram](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0242-valid-anagram) |
-| [0295-find-median-from-data-stream](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/0295-find-median-from-data-stream) |
+| [0295-find-median-from-data-stream](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0295-find-median-from-data-stream) |
 | [0389-find-the-difference](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0389-find-the-difference) |
 | [0645-set-mismatch](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0645-set-mismatch) |
 | [1202-smallest-string-with-swaps](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1202-smallest-string-with-swaps) |
@@ -593,7 +593,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0023-merge-k-sorted-lists](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0023-merge-k-sorted-lists) |
 | [0218-the-skyline-problem](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0218-the-skyline-problem) |
 | [0264-ugly-number-ii](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0264-ugly-number-ii) |
-| [0295-find-median-from-data-stream](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/0295-find-median-from-data-stream) |
+| [0295-find-median-from-data-stream](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0295-find-median-from-data-stream) |
 | [3620-network-recovery-pathways](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3620-network-recovery-pathways) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3947-maximum-number-of-items-from-sale-ii) |
 ## Merge Sort
@@ -814,7 +814,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0173-binary-search-tree-iterator](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0173-binary-search-tree-iterator) |
 | [0208-implement-trie-prefix-tree](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0208-implement-trie-prefix-tree) |
 | [0232-implement-queue-using-stacks](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0232-implement-queue-using-stacks) |
-| [0295-find-median-from-data-stream](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/0295-find-median-from-data-stream) |
+| [0295-find-median-from-data-stream](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0295-find-median-from-data-stream) |
 | [1352-product-of-the-last-k-numbers](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1357-apply-discount-every-n-orders) |
 ## Bidirectional Search
@@ -905,7 +905,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Data Stream
 |  |
 | ------- |
-| [0295-find-median-from-data-stream](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/0295-find-median-from-data-stream) |
+| [0295-find-median-from-data-stream](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0295-find-median-from-data-stream) |
 | [1352-product-of-the-last-k-numbers](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1352-product-of-the-last-k-numbers) |
 ## Rolling Hash
 |  |
