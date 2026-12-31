@@ -112,7 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0242-valid-anagram) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0297-serialize-and-deserialize-binary-tree) |
 | [0299-bulls-and-cows](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0299-bulls-and-cows) |
-| [0301-remove-invalid-parentheses](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/0301-remove-invalid-parentheses) |
+| [0301-remove-invalid-parentheses](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0301-remove-invalid-parentheses) |
 | [0344-reverse-string](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0345-reverse-vowels-of-a-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0387-first-unique-character-in-a-string) |
@@ -585,7 +585,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0131-palindrome-partitioning](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0131-palindrome-partitioning) |
 | [0140-word-break-ii](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0140-word-break-ii) |
 | [0212-word-search-ii](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0212-word-search-ii) |
-| [0301-remove-invalid-parentheses](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/0301-remove-invalid-parentheses) |
+| [0301-remove-invalid-parentheses](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0301-remove-invalid-parentheses) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3348-smallest-divisible-digit-product-ii) |
 ## Sliding Window
 |  |
@@ -746,7 +746,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0133-clone-graph](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0133-clone-graph) |
 | [0207-course-schedule](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0207-course-schedule) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0297-serialize-and-deserialize-binary-tree) |
-| [0301-remove-invalid-parentheses](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/0301-remove-invalid-parentheses) |
+| [0301-remove-invalid-parentheses](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0301-remove-invalid-parentheses) |
 | [1202-smallest-string-with-swaps](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1203-sort-items-by-groups-respecting-dependencies) |
 | [1267-count-servers-that-communicate](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1267-count-servers-that-communicate) |
