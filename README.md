@@ -117,7 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0389-find-the-difference](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0389-find-the-difference) |
 | [0392-is-subsequence](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0392-is-subsequence) |
 | [0434-number-of-segments-in-a-string](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0434-number-of-segments-in-a-string) |
-| [0472-concatenated-words](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/0472-concatenated-words) |
+| [0472-concatenated-words](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0472-concatenated-words) |
 | [0520-detect-capital](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0520-detect-capital) |
 | [0521-longest-uncommon-subsequence-i](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0521-longest-uncommon-subsequence-i) |
 | [0551-student-attendance-record-i](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0551-student-attendance-record-i) |
@@ -205,7 +205,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0242-valid-anagram) |
 | [0295-find-median-from-data-stream](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0295-find-median-from-data-stream) |
 | [0389-find-the-difference](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0389-find-the-difference) |
-| [0472-concatenated-words](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/0472-concatenated-words) |
+| [0472-concatenated-words](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0472-concatenated-words) |
 | [0645-set-mismatch](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0645-set-mismatch) |
 | [1202-smallest-string-with-swaps](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1202-smallest-string-with-swaps) |
 | [1833-maximum-ice-cream-bars](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1833-maximum-ice-cream-bars) |
@@ -287,7 +287,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0212-word-search-ii](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0212-word-search-ii) |
 | [0218-the-skyline-problem](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0218-the-skyline-problem) |
 | [0283-move-zeroes](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0283-move-zeroes) |
-| [0472-concatenated-words](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/0472-concatenated-words) |
+| [0472-concatenated-words](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0472-concatenated-words) |
 | [0645-set-mismatch](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0645-set-mismatch) |
 | [1202-smallest-string-with-swaps](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1202-smallest-string-with-swaps) |
 | [1267-count-servers-that-communicate](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1267-count-servers-that-communicate) |
@@ -329,7 +329,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0140-word-break-ii](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0140-word-break-ii) |
 | [0208-implement-trie-prefix-tree](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0208-implement-trie-prefix-tree) |
 | [0212-word-search-ii](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0212-word-search-ii) |
-| [0472-concatenated-words](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/0472-concatenated-words) |
+| [0472-concatenated-words](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0472-concatenated-words) |
 ## Queue
 |  |
 | ------- |
@@ -393,7 +393,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0188-best-time-to-buy-and-sell-stock-iv) |
 | [0264-ugly-number-ii](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0264-ugly-number-ii) |
 | [0392-is-subsequence](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0392-is-subsequence) |
-| [0472-concatenated-words](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/0472-concatenated-words) |
+| [0472-concatenated-words](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0472-concatenated-words) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1524-number-of-sub-arrays-with-odd-sum) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
@@ -715,7 +715,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0144-binary-tree-preorder-traversal](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0145-binary-tree-postorder-traversal) |
 | [0207-course-schedule](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0207-course-schedule) |
-| [0472-concatenated-words](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/0472-concatenated-words) |
+| [0472-concatenated-words](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0472-concatenated-words) |
 | [1202-smallest-string-with-swaps](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1203-sort-items-by-groups-respecting-dependencies) |
 | [1267-count-servers-that-communicate](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1267-count-servers-that-communicate) |
