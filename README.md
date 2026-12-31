@@ -110,7 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0208-implement-trie-prefix-tree](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0208-implement-trie-prefix-tree) |
 | [0212-word-search-ii](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0212-word-search-ii) |
 | [0242-valid-anagram](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0242-valid-anagram) |
-| [0297-serialize-and-deserialize-binary-tree](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/0297-serialize-and-deserialize-binary-tree) |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0297-serialize-and-deserialize-binary-tree) |
 | [0299-bulls-and-cows](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0299-bulls-and-cows) |
 | [0344-reverse-string](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0345-reverse-vowels-of-a-string) |
@@ -691,7 +691,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0144-binary-tree-preorder-traversal](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0145-binary-tree-postorder-traversal) |
 | [0173-binary-search-tree-iterator](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0173-binary-search-tree-iterator) |
-| [0297-serialize-and-deserialize-binary-tree](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/0297-serialize-and-deserialize-binary-tree) |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0297-serialize-and-deserialize-binary-tree) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3331-find-subtree-sizes-after-changes) |
 ## Depth-First Search
 |  |
@@ -717,7 +717,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0144-binary-tree-preorder-traversal](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0145-binary-tree-postorder-traversal) |
 | [0207-course-schedule](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0207-course-schedule) |
-| [0297-serialize-and-deserialize-binary-tree](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/0297-serialize-and-deserialize-binary-tree) |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0297-serialize-and-deserialize-binary-tree) |
 | [0472-concatenated-words](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0472-concatenated-words) |
 | [1202-smallest-string-with-swaps](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1203-sort-items-by-groups-respecting-dependencies) |
@@ -743,7 +743,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0130-surrounded-regions](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0130-surrounded-regions) |
 | [0133-clone-graph](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0133-clone-graph) |
 | [0207-course-schedule](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0207-course-schedule) |
-| [0297-serialize-and-deserialize-binary-tree](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/0297-serialize-and-deserialize-binary-tree) |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0297-serialize-and-deserialize-binary-tree) |
 | [1202-smallest-string-with-swaps](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1203-sort-items-by-groups-respecting-dependencies) |
 | [1267-count-servers-that-communicate](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1267-count-servers-that-communicate) |
@@ -778,7 +778,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0144-binary-tree-preorder-traversal](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0145-binary-tree-postorder-traversal) |
 | [0173-binary-search-tree-iterator](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0173-binary-search-tree-iterator) |
-| [0297-serialize-and-deserialize-binary-tree](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/0297-serialize-and-deserialize-binary-tree) |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0297-serialize-and-deserialize-binary-tree) |
 ## Newton's Method
 |  |
 | ------- |
@@ -826,7 +826,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0208-implement-trie-prefix-tree](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0208-implement-trie-prefix-tree) |
 | [0232-implement-queue-using-stacks](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0232-implement-queue-using-stacks) |
 | [0295-find-median-from-data-stream](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0295-find-median-from-data-stream) |
-| [0297-serialize-and-deserialize-binary-tree](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/0297-serialize-and-deserialize-binary-tree) |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0297-serialize-and-deserialize-binary-tree) |
 | [1352-product-of-the-last-k-numbers](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1357-apply-discount-every-n-orders) |
 ## Bidirectional Search
