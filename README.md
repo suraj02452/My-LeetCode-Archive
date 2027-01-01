@@ -290,6 +290,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0218-the-skyline-problem](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0218-the-skyline-problem) |
 | [0283-move-zeroes](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0283-move-zeroes) |
 | [0312-burst-balloons](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0312-burst-balloons) |
+| [0315-count-of-smaller-numbers-after-self](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [0472-concatenated-words](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0472-concatenated-words) |
 | [0645-set-mismatch](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0645-set-mismatch) |
 | [1202-smallest-string-with-swaps](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1202-smallest-string-with-swaps) |
@@ -451,6 +452,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0081-search-in-rotated-sorted-array-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0153-find-minimum-in-rotated-sorted-array) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0154-find-minimum-in-rotated-sorted-array-ii) |
+| [0315-count-of-smaller-numbers-after-self](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [1201-ugly-number-iii](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1201-ugly-number-iii) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3532-path-existence-queries-in-a-graph-i) |
 | [3620-network-recovery-pathways](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3620-network-recovery-pathways) |
@@ -511,6 +513,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0190-reverse-bits](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0191-number-of-1-bits) |
 | [0218-the-skyline-problem](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0218-the-skyline-problem) |
+| [0315-count-of-smaller-numbers-after-self](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3739-count-subarrays-with-majority-element-ii) |
 ## Linked List
 |  |
@@ -611,6 +614,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0023-merge-k-sorted-lists) |
 | [0148-sort-list](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0148-sort-list) |
+| [0315-count-of-smaller-numbers-after-self](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3739-count-subarrays-with-majority-element-ii) |
 ## Enumeration
 |  |
@@ -918,6 +922,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0218-the-skyline-problem](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0218-the-skyline-problem) |
+| [0315-count-of-smaller-numbers-after-self](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/3739-count-subarrays-with-majority-element-ii) |
 ## Data Stream
 |  |
@@ -972,6 +977,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0218-the-skyline-problem](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0218-the-skyline-problem) |
+| [0315-count-of-smaller-numbers-after-self](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/0315-count-of-smaller-numbers-after-self) |
 ## Sweep Line
 |  |
 | ------- |
@@ -980,4 +986,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0218-the-skyline-problem](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0218-the-skyline-problem) |
+| [0315-count-of-smaller-numbers-after-self](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/0315-count-of-smaller-numbers-after-self) |
+## Treap
+|  |
+| ------- |
+| [0315-count-of-smaller-numbers-after-self](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/0315-count-of-smaller-numbers-after-self) |
 <!---LeetCode Topics End-->
