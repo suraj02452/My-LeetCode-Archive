@@ -289,6 +289,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0212-word-search-ii](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0212-word-search-ii) |
 | [0218-the-skyline-problem](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0218-the-skyline-problem) |
 | [0283-move-zeroes](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0283-move-zeroes) |
+| [0312-burst-balloons](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/0312-burst-balloons) |
 | [0472-concatenated-words](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0472-concatenated-words) |
 | [0645-set-mismatch](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0645-set-mismatch) |
 | [1202-smallest-string-with-swaps](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1202-smallest-string-with-swaps) |
@@ -394,6 +395,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0174-dungeon-game](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0174-dungeon-game) |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0188-best-time-to-buy-and-sell-stock-iv) |
 | [0264-ugly-number-ii](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0264-ugly-number-ii) |
+| [0312-burst-balloons](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/0312-burst-balloons) |
 | [0392-is-subsequence](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0392-is-subsequence) |
 | [0472-concatenated-words](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0472-concatenated-words) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1524-number-of-sub-arrays-with-odd-sum) |
