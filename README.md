@@ -56,7 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0283-move-zeroes) |
 | [0295-find-median-from-data-stream](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0295-find-median-from-data-stream) |
-| [0321-create-maximum-number](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/0321-create-maximum-number) |
+| [0321-create-maximum-number](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0321-create-maximum-number) |
 | [0344-reverse-string](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0392-is-subsequence) |
@@ -292,7 +292,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0283-move-zeroes) |
 | [0312-burst-balloons](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0312-burst-balloons) |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0315-count-of-smaller-numbers-after-self) |
-| [0321-create-maximum-number](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/0321-create-maximum-number) |
+| [0321-create-maximum-number](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0321-create-maximum-number) |
 | [0472-concatenated-words](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0472-concatenated-words) |
 | [0645-set-mismatch](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0645-set-mismatch) |
 | [1202-smallest-string-with-swaps](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1202-smallest-string-with-swaps) |
@@ -428,7 +428,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0155-min-stack](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0155-min-stack) |
 | [0173-binary-search-tree-iterator](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0173-binary-search-tree-iterator) |
 | [0232-implement-queue-using-stacks](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0232-implement-queue-using-stacks) |
-| [0321-create-maximum-number](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/0321-create-maximum-number) |
+| [0321-create-maximum-number](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0321-create-maximum-number) |
 | [0874-backspace-string-compare](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0874-backspace-string-compare) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1081-smallest-subsequence-of-distinct-characters) |
 | [2104-sum-of-subarray-ranges](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/2104-sum-of-subarray-ranges) |
@@ -564,7 +564,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0134-gas-station](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0134-gas-station) |
 | [0135-candy](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0135-candy) |
 | [0179-largest-number](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0179-largest-number) |
-| [0321-create-maximum-number](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/0321-create-maximum-number) |
+| [0321-create-maximum-number](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0321-create-maximum-number) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1081-smallest-subsequence-of-distinct-characters) |
 | [1833-maximum-ice-cream-bars](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1833-maximum-ice-cream-bars) |
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1846-maximum-element-after-decreasing-and-rearranging) |
@@ -671,7 +671,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0042-trapping-rain-water) |
-| [0321-create-maximum-number](https://github.com/suraj02452/My-LeetCode-Archive/tree/master/0321-create-maximum-number) |
+| [0321-create-maximum-number](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/0321-create-maximum-number) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/1081-smallest-subsequence-of-distinct-characters) |
 | [2104-sum-of-subarray-ranges](https://github.com/suraj02452/My-LeetCode-Archive/tree/main/2104-sum-of-subarray-ranges) |
 ## Tree
